@@ -1,0 +1,19 @@
+{
+  "name": "Saitenstudio",
+  "short_name": "Saitenstudio",
+  "description": "Gitarre üben: stimmen, Akkorde, Wechsel, Takt und Songs. Alles bleibt auf dem Gerät.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "/saitenstudio/",
+  "scope": "/saitenstudio/",
+  "display": "standalone",
+  "background_color": "#121016",
+  "theme_color": "#121016",
+  "categories": ["music", "education"],
+  "icons": [
+    { "src": "/saitenstudio/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/saitenstudio/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/saitenstudio/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/saitenstudio/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
